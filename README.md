@@ -66,33 +66,46 @@ Statut : À FAIRE.
 
 3. Organisation du projet
 
-L'organisation actuelle des fichiers est la suivante :
+Le projet est organisé en dossiers distincts afin de séparer les exercices, les notebooks, les données brutes, les données nettoyées et les résultats des traitements.
 
-soil_maping_test/
+Structure actuelle du projet
+
+soil-maping-test/
 │
-├── partie_A/
-│   │
-│   ├── ex1_nettoyage/
-│   │   ├── Koutiebou_ex1.ipynb
-│   │   └── data_raw/
-│   │       └── soil_points_raw.csv
-        └── data_clean
-            └── Koutiebou_ex1_clean.csv
-            
-│   │
-│   ├── ex2_geospatial/
-│   │   ├── Koutiebou_ex2.ipynb
-│   │   ├── data/
-│   │   │   ├── soil_points_clean.csv
-│   │   │   └── raster/
-│   │   └── resultats/
-│   │
-│   └── ex6_gee/
-│       
+├── .gitignore
+├── README.md
 │
-├── partie_B/
-│
-└── partie_C/
+└── partie_A/
+    │
+    ├── ex1_nettoyage/
+    │   ├── Koutiebou_ex1.ipynb
+    │   │
+    │   ├── data_raw/
+    │   │   └── soil_points_raw.csv
+    │   │
+    │   └── data_clean/
+    │       └── Koutiebou_ex1_clean.csv
+    │
+    └── ex2_geospatial/
+        ├── Koutiebou_ex2.ipynb
+        │
+        ├── data/
+        │   ├── soil_points_clean.csv
+        │   │
+        │   └── raster/
+        │       ├── zoneA_stack.tif
+        │       └── zoneB_stack.tif
+        │
+        └── resultats/
+            └── Koutiebou_ex2_BSI_zoneA.tif
+
+Travaux à venir
+
+Les autres exercices seront ajoutés progressivement au projet :
+
+- Partie A : finalisation de l'exercice 6.2 (correction du script Google Earth Engine).
+- Partie B : exercices 3 (Random Forest), 4 (validation spatiale) et 5 (CNN).
+- Partie C : exercices 7 et 8.
 
 
 
